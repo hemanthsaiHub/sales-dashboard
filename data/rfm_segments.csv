@@ -1,0 +1,501 @@
+Customer ID,Customer_Name,Segment,Region,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,RFM_Total,Customer_Segment,Segment_Color
+CUST-0001,Susan Jones,Consumer,West,272,12,51113.83,1,4,5,14,10,At Risk,#e74c3c
+CUST-0002,Susan Johnson,Home Office,East,3,12,24447.15,5,4,2,54,11,Champions,#2ecc71
+CUST-0003,Michael Smith,Consumer,West,623,5,26271.5,1,1,2,11,4,Lost,#c0392b
+CUST-0004,Patricia Wilson,Home Office,West,153,10,43740.49,2,3,4,23,9,Need Attention,#e67e22
+CUST-0005,Patricia Thomas,Home Office,West,88,8,24055.03,3,2,2,32,7,Promising,#f39c12
+CUST-0006,Linda Anderson,Corporate,Central,56,18,75586.55,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0007,Susan Miller,Corporate,West,25,11,23785.26,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0008,Patricia Moore,Corporate,South,19,9,28095.5,5,2,2,52,9,Potential Loyalists,#3498db
+CUST-0009,Michael Johnson,Corporate,West,67,11,54493.98,3,3,5,33,11,Promising,#f39c12
+CUST-0010,Robert Moore,Consumer,South,88,6,35847.59,3,1,3,31,7,Promising,#f39c12
+CUST-0011,Mary Miller,Consumer,Central,90,11,45197.42,3,3,4,33,10,Promising,#f39c12
+CUST-0012,Jessica Garcia,Home Office,South,62,7,22337.13,3,1,1,31,5,Promising,#f39c12
+CUST-0013,James Taylor,Consumer,East,31,5,15717.25,4,1,1,41,6,Potential Loyalists,#3498db
+CUST-0014,Jessica Brown,Consumer,South,10,16,63962.8,5,5,5,55,15,Champions,#2ecc71
+CUST-0015,Linda Taylor,Corporate,Central,90,11,28342.6,3,3,2,33,8,Promising,#f39c12
+CUST-0016,Jennifer Brown,Home Office,East,45,16,48691.46,4,5,4,45,13,Loyal Customers,#27ae60
+CUST-0017,Barbara Taylor,Consumer,South,44,10,28726.25,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0018,Linda Miller,Corporate,East,366,13,43085.63,1,4,4,14,9,At Risk,#e74c3c
+CUST-0019,Jessica Moore,Consumer,East,7,7,8547.46,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0020,Richard Garcia,Corporate,East,163,10,31842.51,2,3,3,23,8,Need Attention,#e67e22
+CUST-0021,Patricia Anderson,Home Office,South,79,9,24883.41,3,2,2,32,7,Promising,#f39c12
+CUST-0022,David Davis,Corporate,South,100,8,26903.76,3,2,2,32,7,Promising,#f39c12
+CUST-0023,Robert Williams,Consumer,Central,10,8,20146.74,5,2,1,52,8,Potential Loyalists,#3498db
+CUST-0024,Michael Anderson,Corporate,South,376,11,35058.69,1,3,3,13,7,Lost,#c0392b
+CUST-0025,John Wilson,Corporate,South,25,17,59976.54,5,5,5,55,15,Champions,#2ecc71
+CUST-0026,Jessica Johnson,Consumer,West,18,11,33858.49,5,3,3,53,11,Potential Loyalists,#3498db
+CUST-0027,Barbara Johnson,Corporate,East,78,9,53086.91,3,2,5,32,10,Promising,#f39c12
+CUST-0028,Linda Wilson,Corporate,Central,19,17,78051.39,5,5,5,55,15,Champions,#2ecc71
+CUST-0029,David Wilson,Corporate,West,210,7,24281.21,1,1,2,11,4,Lost,#c0392b
+CUST-0030,Robert Miller,Consumer,South,31,11,17322.11,4,3,1,43,8,Potential Loyalists,#3498db
+CUST-0031,Susan Thomas,Corporate,Central,211,13,30977.75,1,4,2,14,7,At Risk,#e74c3c
+CUST-0032,Mary Jackson,Home Office,East,15,13,45615.06,5,4,4,54,13,Champions,#2ecc71
+CUST-0033,Barbara Brown,Consumer,South,169,16,86754.33,2,5,5,25,12,At Risk,#e74c3c
+CUST-0034,William Moore,Home Office,South,161,9,34068.95,2,2,3,22,7,Lost,#c0392b
+CUST-0035,Jennifer Davis,Consumer,West,70,15,47510.37,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0036,Jessica Moore,Corporate,West,46,7,26710.01,4,1,2,41,7,Potential Loyalists,#3498db
+CUST-0037,Patricia Anderson,Consumer,East,90,13,42503.64,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0038,Jessica Johnson,Home Office,West,157,13,48262.93,2,4,4,24,10,Need Attention,#e67e22
+CUST-0039,David Davis,Home Office,East,53,13,43707.24,4,4,4,44,12,Loyal Customers,#27ae60
+CUST-0040,William Jackson,Home Office,East,299,9,33400.17,1,2,3,12,6,Lost,#c0392b
+CUST-0041,William Moore,Home Office,Central,68,17,68638.08,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0042,Michael Taylor,Home Office,East,12,9,23031.69,5,2,1,52,8,Potential Loyalists,#3498db
+CUST-0043,William Davis,Consumer,South,60,11,48514.73,4,4,4,44,12,Loyal Customers,#27ae60
+CUST-0044,Mary Garcia,Consumer,East,127,8,32928.15,2,2,3,22,7,Lost,#c0392b
+CUST-0045,Patricia Smith,Consumer,East,57,12,52595.99,4,4,5,44,13,Loyal Customers,#27ae60
+CUST-0046,Mary Smith,Corporate,West,51,7,16812.37,4,1,1,41,6,Potential Loyalists,#3498db
+CUST-0047,Patricia Jones,Home Office,West,264,8,35971.95,1,2,3,12,6,Lost,#c0392b
+CUST-0048,William Williams,Home Office,Central,15,13,50426.42,5,4,4,54,13,Champions,#2ecc71
+CUST-0049,Richard Davis,Corporate,Central,92,9,32317.86,3,2,3,32,8,Promising,#f39c12
+CUST-0050,Mary Taylor,Corporate,East,43,8,30365.51,4,2,2,42,8,Potential Loyalists,#3498db
+CUST-0051,Michael Davis,Home Office,South,95,11,37102.18,3,4,3,34,10,Loyal Customers,#27ae60
+CUST-0052,James Miller,Home Office,West,61,13,50602.9,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0053,Patricia Brown,Consumer,South,114,11,44374.86,2,4,4,24,10,Need Attention,#e67e22
+CUST-0054,Michael Williams,Corporate,Central,96,12,30430.12,3,4,2,34,9,Loyal Customers,#27ae60
+CUST-0055,Jessica Johnson,Corporate,Central,98,14,36511.93,3,5,3,35,11,Loyal Customers,#27ae60
+CUST-0056,David Wilson,Consumer,West,101,9,54538.25,3,2,5,32,10,Promising,#f39c12
+CUST-0057,John Miller,Corporate,West,144,10,22228.46,2,3,1,23,6,Need Attention,#e67e22
+CUST-0058,Jessica Miller,Consumer,Central,220,8,13012.88,1,2,1,12,4,Lost,#c0392b
+CUST-0059,James Miller,Corporate,East,115,11,28641.14,2,4,2,24,8,Need Attention,#e67e22
+CUST-0060,Michael Thomas,Home Office,Central,67,12,32771.6,3,4,3,34,10,Loyal Customers,#27ae60
+CUST-0061,Patricia Jones,Consumer,Central,77,10,29680.84,3,3,2,33,8,Promising,#f39c12
+CUST-0062,Susan Wilson,Consumer,West,2,8,33657.74,5,2,3,52,10,Potential Loyalists,#3498db
+CUST-0063,James Anderson,Corporate,South,71,8,34427.49,3,2,3,32,8,Promising,#f39c12
+CUST-0064,William Johnson,Consumer,East,1,8,37145.23,5,2,3,52,10,Potential Loyalists,#3498db
+CUST-0065,Mary Taylor,Consumer,West,40,10,28120.33,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0066,Barbara Brown,Home Office,Central,139,10,41904.61,2,3,4,23,9,Need Attention,#e67e22
+CUST-0067,Mary Miller,Home Office,West,8,5,11804.67,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0068,Patricia Taylor,Home Office,South,160,13,54678.06,2,4,5,24,11,Need Attention,#e67e22
+CUST-0069,Robert Miller,Consumer,South,287,7,23962.67,1,1,2,11,4,Lost,#c0392b
+CUST-0070,Jennifer Moore,Consumer,South,235,6,26788.14,1,1,2,11,4,Lost,#c0392b
+CUST-0071,Barbara Anderson,Consumer,West,34,10,36229.49,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0072,Patricia Wilson,Corporate,West,131,11,37047.87,2,4,3,24,9,Need Attention,#e67e22
+CUST-0073,Mary Brown,Corporate,East,132,12,52219.51,2,4,5,24,11,Need Attention,#e67e22
+CUST-0074,Linda Jackson,Home Office,South,12,9,39414.69,5,2,4,52,11,Potential Loyalists,#3498db
+CUST-0075,Richard Taylor,Home Office,South,9,6,18696.28,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0076,Robert Taylor,Consumer,West,119,12,22781.88,2,4,1,24,7,Need Attention,#e67e22
+CUST-0077,Mary Johnson,Home Office,East,24,11,31237.17,5,4,3,54,12,Champions,#2ecc71
+CUST-0078,Robert Anderson,Consumer,East,147,12,26407.14,2,4,2,24,8,Need Attention,#e67e22
+CUST-0079,David Taylor,Corporate,South,162,12,25540.71,2,4,2,24,8,Need Attention,#e67e22
+CUST-0080,Jessica Smith,Consumer,Central,60,10,43627.91,4,3,4,43,11,Potential Loyalists,#3498db
+CUST-0081,James Smith,Corporate,Central,88,15,55576.79,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0082,John Thomas,Corporate,East,4,11,33746.24,5,4,3,54,12,Champions,#2ecc71
+CUST-0083,James Johnson,Consumer,Central,228,6,16277.58,1,1,1,11,3,Lost,#c0392b
+CUST-0084,James Jackson,Corporate,East,37,10,24293.4,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0085,John Smith,Corporate,East,448,6,30180.55,1,1,2,11,4,Lost,#c0392b
+CUST-0086,Jennifer Brown,Home Office,South,82,13,47788.94,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0087,Jennifer Moore,Home Office,East,33,5,11567.52,4,1,1,41,6,Potential Loyalists,#3498db
+CUST-0088,Susan Williams,Consumer,Central,315,9,43919.91,1,2,4,12,7,Lost,#c0392b
+CUST-0089,Michael Smith,Consumer,East,60,11,33323.22,4,4,3,44,11,Loyal Customers,#27ae60
+CUST-0090,Richard Taylor,Home Office,South,235,4,6403.19,1,1,1,11,3,Lost,#c0392b
+CUST-0091,John Moore,Home Office,East,256,8,28299.82,1,2,2,12,5,Lost,#c0392b
+CUST-0092,Jessica Smith,Corporate,West,187,8,24479.44,1,2,2,12,5,Lost,#c0392b
+CUST-0093,Jessica Davis,Corporate,East,3,12,36392.28,5,4,3,54,12,Champions,#2ecc71
+CUST-0094,Patricia Smith,Home Office,South,66,13,55228.21,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0095,Jennifer Jones,Consumer,East,126,15,54257.47,2,5,5,25,12,At Risk,#e74c3c
+CUST-0096,David Wilson,Corporate,South,38,14,66893.1,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0097,Mary Jones,Consumer,South,121,17,63706.09,2,5,5,25,12,At Risk,#e74c3c
+CUST-0098,Mary Anderson,Corporate,South,54,10,31012.2,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0099,Michael Anderson,Home Office,South,121,15,63427.18,2,5,5,25,12,At Risk,#e74c3c
+CUST-0100,Barbara Brown,Corporate,West,361,4,12412.5,1,1,1,11,3,Lost,#c0392b
+CUST-0101,James Wilson,Home Office,West,4,16,55961.95,5,5,5,55,15,Champions,#2ecc71
+CUST-0102,Michael Johnson,Home Office,East,3,15,72393.18,5,5,5,55,15,Champions,#2ecc71
+CUST-0103,Jennifer Taylor,Consumer,South,35,11,29426.51,4,4,2,44,10,Loyal Customers,#27ae60
+CUST-0104,Robert Taylor,Corporate,South,21,7,27182.79,5,1,2,51,8,Potential Loyalists,#3498db
+CUST-0105,Susan Jones,Home Office,South,147,13,41340.01,2,5,4,25,11,At Risk,#e74c3c
+CUST-0106,Michael Taylor,Corporate,East,35,11,65955.25,4,4,5,44,13,Loyal Customers,#27ae60
+CUST-0107,Barbara Jones,Corporate,East,128,10,44407.2,2,3,4,23,9,Need Attention,#e67e22
+CUST-0108,Robert Brown,Corporate,West,47,10,25522.79,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0109,Linda Davis,Home Office,South,151,10,26895.73,2,3,2,23,7,Need Attention,#e67e22
+CUST-0110,Linda Moore,Home Office,East,138,10,38058.48,2,3,3,23,8,Need Attention,#e67e22
+CUST-0111,Robert Wilson,Home Office,East,82,4,2427.3,3,1,1,31,5,Promising,#f39c12
+CUST-0112,Jessica Moore,Consumer,South,19,14,53836.59,5,5,5,55,15,Champions,#2ecc71
+CUST-0113,Richard Brown,Consumer,South,125,8,31311.53,2,2,3,22,7,Lost,#c0392b
+CUST-0114,Patricia Davis,Home Office,West,202,10,39931.55,1,3,4,13,8,Lost,#c0392b
+CUST-0115,Michael Taylor,Home Office,West,78,8,38223.16,3,2,3,32,8,Promising,#f39c12
+CUST-0116,Linda Miller,Consumer,East,91,14,54161.56,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0117,Richard Jackson,Consumer,East,193,8,37631.86,1,2,3,12,6,Lost,#c0392b
+CUST-0118,John Moore,Home Office,Central,126,8,26825.71,2,2,2,22,6,Lost,#c0392b
+CUST-0119,William Brown,Consumer,Central,7,12,54709.52,5,4,5,54,14,Champions,#2ecc71
+CUST-0120,Richard Davis,Home Office,Central,103,7,21204.4,3,1,1,31,5,Promising,#f39c12
+CUST-0121,Barbara Jackson,Home Office,South,69,8,28718.22,3,2,2,32,7,Promising,#f39c12
+CUST-0122,Linda Williams,Home Office,Central,91,7,21829.99,3,1,1,31,5,Promising,#f39c12
+CUST-0123,Robert Moore,Consumer,Central,94,6,21521.06,3,1,1,31,5,Promising,#f39c12
+CUST-0124,Linda Taylor,Consumer,South,62,13,38125.79,3,5,3,35,11,Loyal Customers,#27ae60
+CUST-0125,Mary Thomas,Corporate,South,61,8,27936.58,3,2,2,32,7,Promising,#f39c12
+CUST-0126,Jennifer Garcia,Home Office,East,33,11,37494.07,4,4,3,44,11,Loyal Customers,#27ae60
+CUST-0127,John Brown,Corporate,West,306,10,48096.37,1,3,4,13,8,Lost,#c0392b
+CUST-0128,Mary Miller,Corporate,East,206,10,28616.34,1,3,2,13,6,Lost,#c0392b
+CUST-0129,Linda Miller,Consumer,South,93,12,37895.07,3,4,3,34,10,Loyal Customers,#27ae60
+CUST-0130,Michael Moore,Home Office,East,89,7,31364.83,3,1,3,31,7,Promising,#f39c12
+CUST-0131,Michael Davis,Consumer,West,328,5,14552.19,1,1,1,11,3,Lost,#c0392b
+CUST-0132,Richard Miller,Corporate,South,193,5,13743.74,1,1,1,11,3,Lost,#c0392b
+CUST-0133,Patricia Jones,Corporate,East,178,12,50317.84,2,4,4,24,10,Need Attention,#e67e22
+CUST-0134,Michael Garcia,Home Office,Central,175,9,21212.76,2,2,1,22,5,Lost,#c0392b
+CUST-0135,Jessica Davis,Consumer,Central,52,10,51184.25,4,3,5,43,12,Potential Loyalists,#3498db
+CUST-0136,Barbara Anderson,Home Office,West,222,15,52152.53,1,5,5,15,11,At Risk,#e74c3c
+CUST-0137,David Miller,Consumer,West,296,8,21194.48,1,2,1,12,4,Lost,#c0392b
+CUST-0138,James Jones,Corporate,Central,86,8,35868.82,3,2,3,32,8,Promising,#f39c12
+CUST-0139,Linda Garcia,Corporate,South,138,8,35554.13,2,2,3,22,7,Lost,#c0392b
+CUST-0140,Richard Jackson,Corporate,Central,38,9,33848.66,4,2,3,42,9,Potential Loyalists,#3498db
+CUST-0141,Linda Smith,Home Office,South,40,15,59596.87,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0142,Patricia Taylor,Consumer,West,288,8,36604.1,1,2,3,12,6,Lost,#c0392b
+CUST-0143,Patricia Brown,Consumer,West,148,7,8635.32,2,1,1,21,4,Lost,#c0392b
+CUST-0144,John Davis,Home Office,East,291,8,30670.08,1,2,2,12,5,Lost,#c0392b
+CUST-0145,Patricia Davis,Home Office,West,178,6,20299.79,2,1,1,21,4,Lost,#c0392b
+CUST-0146,John Anderson,Home Office,South,116,12,25552.18,2,4,2,24,8,Need Attention,#e67e22
+CUST-0147,Robert Johnson,Home Office,West,171,6,20201.1,2,1,1,21,4,Lost,#c0392b
+CUST-0148,Barbara Taylor,Corporate,West,146,6,25382.14,2,1,2,21,5,Lost,#c0392b
+CUST-0149,Mary Anderson,Home Office,Central,21,15,45591.95,5,5,4,55,14,Champions,#2ecc71
+CUST-0150,Susan Moore,Corporate,East,227,8,15473.92,1,2,1,12,4,Lost,#c0392b
+CUST-0151,Richard Smith,Corporate,West,76,11,36121.67,3,4,3,34,10,Loyal Customers,#27ae60
+CUST-0152,Mary Wilson,Home Office,Central,48,15,51686.96,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0153,Jessica Miller,Corporate,South,85,6,21754.22,3,1,1,31,5,Promising,#f39c12
+CUST-0154,Jennifer Taylor,Corporate,West,35,14,61248.35,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0155,John Thomas,Home Office,East,30,8,11013.75,4,2,1,42,7,Potential Loyalists,#3498db
+CUST-0156,Richard Wilson,Corporate,South,218,5,28116.93,1,1,2,11,4,Lost,#c0392b
+CUST-0157,Jessica Thomas,Home Office,Central,132,10,58046.73,2,3,5,23,10,Need Attention,#e67e22
+CUST-0158,Jessica Brown,Consumer,South,137,10,28613.36,2,3,2,23,7,Need Attention,#e67e22
+CUST-0159,Patricia Moore,Corporate,South,142,6,18727.05,2,1,1,21,4,Lost,#c0392b
+CUST-0160,James Davis,Corporate,Central,81,9,32357.45,3,2,3,32,8,Promising,#f39c12
+CUST-0161,Patricia Garcia,Corporate,East,74,9,36929.5,3,2,3,32,8,Promising,#f39c12
+CUST-0162,Barbara Thomas,Corporate,South,65,11,42184.5,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0163,Patricia Johnson,Consumer,West,22,11,39069.67,5,4,3,54,12,Champions,#2ecc71
+CUST-0164,William Moore,Consumer,Central,11,9,42555.75,5,2,4,52,11,Potential Loyalists,#3498db
+CUST-0165,Linda Moore,Consumer,Central,171,7,27314.58,2,1,2,21,5,Lost,#c0392b
+CUST-0166,Patricia Miller,Home Office,West,90,12,49871.5,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0167,David Anderson,Corporate,East,331,9,37657.06,1,2,3,12,6,Lost,#c0392b
+CUST-0168,William Garcia,Corporate,Central,39,12,38156.65,4,4,3,44,11,Loyal Customers,#27ae60
+CUST-0169,Susan Davis,Corporate,South,70,7,11927.23,3,1,1,31,5,Promising,#f39c12
+CUST-0170,Patricia Johnson,Home Office,South,173,12,45040.53,2,4,4,24,10,Need Attention,#e67e22
+CUST-0171,Mary Thomas,Home Office,East,163,8,29623.04,2,2,2,22,6,Lost,#c0392b
+CUST-0172,Patricia Thomas,Corporate,East,35,13,41732.11,4,5,4,45,13,Loyal Customers,#27ae60
+CUST-0173,Richard Wilson,Home Office,South,80,8,27316.31,3,2,2,32,7,Promising,#f39c12
+CUST-0174,Jessica Brown,Corporate,South,9,14,53833.44,5,5,5,55,15,Champions,#2ecc71
+CUST-0175,John Jones,Consumer,East,291,6,24552.06,1,1,2,11,4,Lost,#c0392b
+CUST-0176,James Smith,Home Office,East,11,14,74503.58,5,5,5,55,15,Champions,#2ecc71
+CUST-0177,David Jackson,Corporate,South,147,8,16951.13,2,2,1,22,5,Lost,#c0392b
+CUST-0178,Barbara Jones,Corporate,West,81,13,65254.39,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0179,Jennifer Williams,Consumer,Central,39,9,38631.96,4,2,3,42,9,Potential Loyalists,#3498db
+CUST-0180,Mary Jackson,Consumer,South,115,9,15067.14,2,2,1,22,5,Lost,#c0392b
+CUST-0181,Mary Anderson,Home Office,Central,389,8,30010.61,1,2,2,12,5,Lost,#c0392b
+CUST-0182,John Moore,Home Office,West,209,6,20429.6,1,1,1,11,3,Lost,#c0392b
+CUST-0183,Patricia Johnson,Home Office,South,55,9,44081.53,4,2,4,42,10,Potential Loyalists,#3498db
+CUST-0184,Barbara Moore,Home Office,Central,94,8,39565.79,3,2,4,32,9,Promising,#f39c12
+CUST-0185,Michael Davis,Corporate,East,244,4,16130.2,1,1,1,11,3,Lost,#c0392b
+CUST-0186,Michael Jones,Home Office,South,111,8,30226.98,2,2,2,22,6,Lost,#c0392b
+CUST-0187,Susan Johnson,Consumer,West,62,14,50684.51,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0188,David Johnson,Consumer,East,88,13,45723.08,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0189,William Johnson,Consumer,East,44,11,19534.09,4,4,1,44,9,Loyal Customers,#27ae60
+CUST-0190,Linda Thomas,Home Office,West,191,9,22615.18,1,2,1,12,4,Lost,#c0392b
+CUST-0191,James Brown,Corporate,Central,39,8,17597.56,4,2,1,42,7,Potential Loyalists,#3498db
+CUST-0192,Mary Taylor,Consumer,South,136,8,59668.31,2,2,5,22,9,Lost,#c0392b
+CUST-0193,David Moore,Consumer,South,1,10,29438.74,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0194,William Brown,Home Office,Central,20,6,12289.45,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0195,Jessica Williams,Consumer,East,27,5,21370.39,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0196,Richard Jones,Home Office,West,209,8,28145.0,1,2,2,12,5,Lost,#c0392b
+CUST-0197,Mary Davis,Home Office,South,101,8,29944.3,3,2,2,32,7,Promising,#f39c12
+CUST-0198,Robert Wilson,Home Office,South,124,13,47204.82,2,5,4,25,11,At Risk,#e74c3c
+CUST-0199,Mary Anderson,Consumer,Central,50,11,44172.01,4,4,4,44,12,Loyal Customers,#27ae60
+CUST-0200,Barbara Jones,Consumer,Central,89,8,23390.58,3,2,2,32,7,Promising,#f39c12
+CUST-0201,David Jackson,Home Office,West,38,12,50901.92,4,4,5,44,13,Loyal Customers,#27ae60
+CUST-0202,Barbara Smith,Consumer,West,20,12,43247.3,5,4,4,54,13,Champions,#2ecc71
+CUST-0203,David Davis,Corporate,Central,106,14,82593.65,2,5,5,25,12,At Risk,#e74c3c
+CUST-0204,Michael Taylor,Corporate,East,2,13,45267.58,5,5,4,55,14,Champions,#2ecc71
+CUST-0205,Jennifer Miller,Corporate,West,2,14,58695.0,5,5,5,55,15,Champions,#2ecc71
+CUST-0206,Jessica Williams,Corporate,South,89,7,37885.06,3,1,3,31,7,Promising,#f39c12
+CUST-0207,Robert Taylor,Corporate,Central,11,11,36810.52,5,4,3,54,12,Champions,#2ecc71
+CUST-0208,Mary Garcia,Corporate,West,101,9,14650.17,3,2,1,32,6,Promising,#f39c12
+CUST-0209,Richard Miller,Home Office,South,1,12,56911.65,5,4,5,54,14,Champions,#2ecc71
+CUST-0210,Linda Miller,Consumer,West,60,10,22959.47,4,3,1,43,8,Potential Loyalists,#3498db
+CUST-0211,Jennifer Anderson,Corporate,East,71,11,56883.12,3,4,5,34,12,Loyal Customers,#27ae60
+CUST-0212,Patricia Jones,Home Office,Central,33,12,50664.15,4,4,5,44,13,Loyal Customers,#27ae60
+CUST-0213,Linda Thomas,Corporate,East,160,12,64393.28,2,4,5,24,11,Need Attention,#e67e22
+CUST-0214,David Anderson,Consumer,West,186,4,18999.97,1,1,1,11,3,Lost,#c0392b
+CUST-0215,William Smith,Home Office,East,3,17,57441.22,5,5,5,55,15,Champions,#2ecc71
+CUST-0216,Patricia Jackson,Consumer,Central,16,8,22739.12,5,2,1,52,8,Potential Loyalists,#3498db
+CUST-0217,David Jackson,Consumer,Central,337,7,29586.77,1,1,2,11,4,Lost,#c0392b
+CUST-0218,William Thomas,Corporate,Central,48,7,23385.79,4,1,2,41,7,Potential Loyalists,#3498db
+CUST-0219,Linda Brown,Corporate,Central,39,15,55632.25,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0220,Patricia Anderson,Home Office,East,87,7,22814.9,3,1,1,31,5,Promising,#f39c12
+CUST-0221,Robert Moore,Corporate,East,184,5,6956.9,1,1,1,11,3,Lost,#c0392b
+CUST-0222,Robert Jackson,Consumer,South,41,11,37460.93,4,4,3,44,11,Loyal Customers,#27ae60
+CUST-0223,Jessica Anderson,Home Office,South,1,9,21813.44,5,2,1,52,8,Potential Loyalists,#3498db
+CUST-0224,Linda Wilson,Corporate,Central,170,8,32295.26,2,2,3,22,7,Lost,#c0392b
+CUST-0225,William Moore,Home Office,South,126,14,40793.45,2,5,4,25,11,At Risk,#e74c3c
+CUST-0226,Jennifer Jackson,Consumer,Central,271,7,22329.89,1,1,1,11,3,Lost,#c0392b
+CUST-0227,Michael Brown,Corporate,East,24,8,24617.67,5,2,2,52,9,Potential Loyalists,#3498db
+CUST-0228,Susan Davis,Home Office,West,314,8,14945.16,1,2,1,12,4,Lost,#c0392b
+CUST-0229,David Moore,Home Office,Central,123,16,70729.87,2,5,5,25,12,At Risk,#e74c3c
+CUST-0230,James Williams,Home Office,East,240,8,40936.63,1,2,4,12,7,Lost,#c0392b
+CUST-0231,Jessica Jackson,Corporate,South,217,7,16174.12,1,1,1,11,3,Lost,#c0392b
+CUST-0232,Linda Smith,Home Office,West,48,15,72224.55,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0233,Jessica Taylor,Consumer,East,319,14,35770.2,1,5,3,15,9,At Risk,#e74c3c
+CUST-0234,Richard Jones,Corporate,West,67,9,46490.5,3,2,4,32,9,Promising,#f39c12
+CUST-0235,Jessica Garcia,Home Office,Central,350,10,40515.07,1,3,4,13,8,Lost,#c0392b
+CUST-0236,David Thomas,Corporate,Central,148,13,54630.82,2,5,5,25,12,At Risk,#e74c3c
+CUST-0237,Mary Brown,Home Office,West,30,12,48737.55,4,4,4,44,12,Loyal Customers,#27ae60
+CUST-0238,Susan Johnson,Corporate,South,262,13,58744.76,1,5,5,15,11,At Risk,#e74c3c
+CUST-0239,Linda Williams,Home Office,West,452,7,27493.34,1,1,2,11,4,Lost,#c0392b
+CUST-0240,James Garcia,Consumer,South,35,17,55739.39,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0241,Jennifer Miller,Consumer,South,9,11,19253.86,5,4,1,54,10,Champions,#2ecc71
+CUST-0242,Michael Anderson,Home Office,East,21,11,34988.36,5,4,3,54,12,Champions,#2ecc71
+CUST-0243,John Johnson,Home Office,East,41,8,31410.82,4,2,3,42,9,Potential Loyalists,#3498db
+CUST-0244,David Brown,Corporate,Central,29,10,33346.52,5,3,3,53,11,Potential Loyalists,#3498db
+CUST-0245,Linda Taylor,Corporate,East,112,6,32144.06,2,1,3,21,6,Lost,#c0392b
+CUST-0246,David Smith,Corporate,Central,166,9,36602.16,2,2,3,22,7,Lost,#c0392b
+CUST-0247,John Johnson,Corporate,South,185,10,43921.48,1,3,4,13,8,Lost,#c0392b
+CUST-0248,Robert Taylor,Corporate,South,127,7,37266.55,2,1,3,21,6,Lost,#c0392b
+CUST-0249,Jessica Jones,Consumer,South,47,11,43479.04,4,4,4,44,12,Loyal Customers,#27ae60
+CUST-0250,Mary Brown,Corporate,Central,172,5,14281.44,2,1,1,21,4,Lost,#c0392b
+CUST-0251,Robert Thomas,Corporate,South,192,8,26389.77,1,2,2,12,5,Lost,#c0392b
+CUST-0252,Robert Smith,Home Office,West,157,11,45364.2,2,4,4,24,10,Need Attention,#e67e22
+CUST-0253,Susan Davis,Corporate,West,146,8,33093.47,2,2,3,22,7,Lost,#c0392b
+CUST-0254,Richard Garcia,Consumer,East,196,7,35155.99,1,1,3,11,5,Lost,#c0392b
+CUST-0255,Robert Taylor,Home Office,East,92,13,45510.82,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0256,David Taylor,Consumer,East,19,9,26165.38,5,2,2,52,9,Potential Loyalists,#3498db
+CUST-0257,James Anderson,Corporate,South,4,13,49307.48,5,5,4,55,14,Champions,#2ecc71
+CUST-0258,Robert Garcia,Home Office,East,37,14,39075.8,4,5,3,45,12,Loyal Customers,#27ae60
+CUST-0259,Patricia Williams,Home Office,Central,106,8,28948.04,2,2,2,22,6,Lost,#c0392b
+CUST-0260,William Jones,Consumer,South,102,8,44430.59,3,2,4,32,9,Promising,#f39c12
+CUST-0261,Richard Jones,Home Office,South,111,10,26491.6,2,3,2,23,7,Need Attention,#e67e22
+CUST-0262,Linda Johnson,Consumer,South,163,7,22337.47,2,1,1,21,4,Lost,#c0392b
+CUST-0263,Jessica Moore,Home Office,East,12,10,49962.37,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0264,Richard Miller,Consumer,South,17,14,44499.74,5,5,4,55,14,Champions,#2ecc71
+CUST-0265,Mary Davis,Corporate,South,207,8,29858.85,1,2,2,12,5,Lost,#c0392b
+CUST-0266,Michael Jackson,Home Office,South,375,6,12944.27,1,1,1,11,3,Lost,#c0392b
+CUST-0267,David Brown,Corporate,South,101,9,25686.12,3,2,2,32,7,Promising,#f39c12
+CUST-0268,William Garcia,Home Office,West,311,6,22357.61,1,1,1,11,3,Lost,#c0392b
+CUST-0269,David Jackson,Corporate,East,124,8,29205.78,2,2,2,22,6,Lost,#c0392b
+CUST-0270,Mary Williams,Consumer,South,182,9,29075.24,1,2,2,12,5,Lost,#c0392b
+CUST-0271,Linda Johnson,Consumer,West,42,9,19003.83,4,3,1,43,8,Potential Loyalists,#3498db
+CUST-0272,John Miller,Corporate,East,85,8,38966.71,3,2,3,32,8,Promising,#f39c12
+CUST-0273,Michael Anderson,Home Office,South,4,6,9178.0,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0274,David Johnson,Corporate,East,58,9,23129.69,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0275,James Thomas,Corporate,Central,1048,1,417.35,1,1,1,11,3,Lost,#c0392b
+CUST-0276,Linda Brown,Corporate,East,2,12,66991.86,5,4,5,54,14,Champions,#2ecc71
+CUST-0277,William Taylor,Corporate,West,55,13,63526.2,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0278,Robert Brown,Consumer,West,64,9,33701.74,3,3,3,33,9,Promising,#f39c12
+CUST-0279,David Brown,Home Office,Central,133,7,14874.5,2,1,1,21,4,Lost,#c0392b
+CUST-0280,Richard Garcia,Consumer,West,56,9,38728.52,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0281,Patricia Johnson,Home Office,East,3,7,25113.76,5,1,2,51,8,Potential Loyalists,#3498db
+CUST-0282,Patricia Jackson,Consumer,East,47,13,39020.46,4,5,3,45,12,Loyal Customers,#27ae60
+CUST-0283,Richard Anderson,Consumer,South,134,11,47747.74,2,4,4,24,10,Need Attention,#e67e22
+CUST-0284,John Wilson,Corporate,South,133,14,56999.6,2,5,5,25,12,At Risk,#e74c3c
+CUST-0285,David Jackson,Consumer,East,49,11,31641.81,4,4,3,44,11,Loyal Customers,#27ae60
+CUST-0286,Jennifer Moore,Consumer,East,82,11,53196.41,3,4,5,34,12,Loyal Customers,#27ae60
+CUST-0287,John Jones,Consumer,South,5,14,44312.43,5,5,4,55,14,Champions,#2ecc71
+CUST-0288,William Johnson,Home Office,East,65,18,85351.8,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0289,Linda Moore,Corporate,West,133,11,54873.74,2,4,5,24,11,Need Attention,#e67e22
+CUST-0290,William Brown,Home Office,West,206,5,22029.1,1,1,1,11,3,Lost,#c0392b
+CUST-0291,Robert Davis,Home Office,West,8,14,57187.92,5,5,5,55,15,Champions,#2ecc71
+CUST-0292,Linda Jackson,Corporate,West,37,10,26797.57,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0293,Linda Thomas,Corporate,Central,277,12,46948.32,1,4,4,14,9,At Risk,#e74c3c
+CUST-0294,Jennifer Anderson,Consumer,West,15,17,57619.21,5,5,5,55,15,Champions,#2ecc71
+CUST-0295,Robert Anderson,Home Office,West,35,16,51283.23,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0296,Barbara Wilson,Corporate,South,9,12,67087.03,5,4,5,54,14,Champions,#2ecc71
+CUST-0297,Barbara Miller,Consumer,Central,30,9,32817.3,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0298,Susan Jackson,Consumer,West,342,4,11063.27,1,1,1,11,3,Lost,#c0392b
+CUST-0299,Patricia Miller,Corporate,Central,47,10,39251.35,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0300,Michael Thomas,Consumer,Central,50,17,59192.97,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0301,Jennifer Taylor,Corporate,South,136,11,39075.37,2,4,3,24,9,Need Attention,#e67e22
+CUST-0302,David Davis,Consumer,South,38,10,29300.87,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0303,Mary Miller,Consumer,West,34,9,33412.9,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0304,William Smith,Home Office,South,69,5,12778.44,3,1,1,31,5,Promising,#f39c12
+CUST-0305,Michael Garcia,Home Office,South,409,6,30531.99,1,1,2,11,4,Lost,#c0392b
+CUST-0306,Robert Anderson,Corporate,Central,22,10,47518.78,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0307,Barbara Wilson,Consumer,South,104,10,33484.07,3,3,3,33,9,Promising,#f39c12
+CUST-0308,Patricia Jackson,Consumer,East,79,14,58390.18,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0309,Jennifer Johnson,Corporate,South,267,8,29369.59,1,2,2,12,5,Lost,#c0392b
+CUST-0310,Jessica Wilson,Home Office,East,137,13,54604.67,2,5,5,25,12,At Risk,#e74c3c
+CUST-0311,David Jackson,Home Office,West,52,13,46158.94,4,5,4,45,13,Loyal Customers,#27ae60
+CUST-0312,John Jones,Home Office,South,120,16,59731.8,2,5,5,25,12,At Risk,#e74c3c
+CUST-0313,Jennifer Smith,Consumer,South,165,7,27244.58,2,1,2,21,5,Lost,#c0392b
+CUST-0314,David Miller,Consumer,East,115,10,43101.04,2,3,4,23,9,Need Attention,#e67e22
+CUST-0315,Mary Thomas,Home Office,East,107,10,45118.94,2,3,4,23,9,Need Attention,#e67e22
+CUST-0316,Michael Davis,Corporate,East,12,5,30723.52,5,1,2,51,8,Potential Loyalists,#3498db
+CUST-0317,Robert Thomas,Corporate,East,64,8,17613.69,3,2,1,32,6,Promising,#f39c12
+CUST-0318,John Williams,Home Office,West,17,9,30371.21,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0319,Robert Davis,Home Office,West,88,10,36524.42,3,3,3,33,9,Promising,#f39c12
+CUST-0320,Barbara Davis,Corporate,Central,40,8,16269.15,4,2,1,42,7,Potential Loyalists,#3498db
+CUST-0321,Richard Wilson,Consumer,South,12,5,15508.61,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0322,Mary Jones,Home Office,South,69,11,63696.72,3,4,5,34,12,Loyal Customers,#27ae60
+CUST-0323,David Jones,Consumer,Central,28,16,50542.18,5,5,4,55,14,Champions,#2ecc71
+CUST-0324,Barbara Smith,Consumer,East,42,9,37687.4,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0325,Patricia Moore,Consumer,East,132,12,48209.45,2,4,4,24,10,Need Attention,#e67e22
+CUST-0326,Jennifer Johnson,Consumer,South,152,7,18422.13,2,1,1,21,4,Lost,#c0392b
+CUST-0327,John Williams,Corporate,Central,105,8,37186.82,3,2,3,32,8,Promising,#f39c12
+CUST-0328,William Jackson,Home Office,East,49,17,69342.84,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0329,Michael Jackson,Home Office,South,2,13,51606.21,5,5,5,55,15,Champions,#2ecc71
+CUST-0330,James Davis,Consumer,West,28,6,36126.86,5,1,3,51,9,Potential Loyalists,#3498db
+CUST-0331,Michael Anderson,Corporate,South,29,9,32841.45,5,3,3,53,11,Potential Loyalists,#3498db
+CUST-0332,Mary Miller,Consumer,Central,24,12,45888.25,5,4,4,54,13,Champions,#2ecc71
+CUST-0333,Richard Anderson,Corporate,South,360,8,34460.76,1,2,3,12,6,Lost,#c0392b
+CUST-0334,Michael Jackson,Consumer,South,14,6,32067.51,5,1,3,51,9,Potential Loyalists,#3498db
+CUST-0335,Barbara Miller,Home Office,East,24,12,33335.94,5,4,3,54,12,Champions,#2ecc71
+CUST-0336,Jessica Jones,Home Office,West,190,10,50950.1,1,3,5,13,9,Lost,#c0392b
+CUST-0337,Jennifer Moore,Consumer,South,28,15,56648.75,5,5,5,55,15,Champions,#2ecc71
+CUST-0338,David Johnson,Home Office,West,33,14,59732.32,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0339,Jennifer Thomas,Home Office,East,33,11,57893.68,4,4,5,44,13,Loyal Customers,#27ae60
+CUST-0340,Mary Williams,Corporate,East,41,11,28389.78,4,4,2,44,10,Loyal Customers,#27ae60
+CUST-0341,Barbara Williams,Home Office,East,20,7,32106.63,5,1,3,51,9,Potential Loyalists,#3498db
+CUST-0342,Richard Taylor,Corporate,West,300,10,48354.53,1,3,4,13,8,Lost,#c0392b
+CUST-0343,Richard Anderson,Corporate,Central,31,11,30179.28,4,4,2,44,10,Loyal Customers,#27ae60
+CUST-0344,John Davis,Consumer,South,86,6,24500.82,3,1,2,31,6,Promising,#f39c12
+CUST-0345,David Jones,Corporate,Central,86,11,27102.98,3,4,2,34,9,Loyal Customers,#27ae60
+CUST-0346,William Johnson,Corporate,West,1061,1,4274.84,1,1,1,11,3,Lost,#c0392b
+CUST-0347,James Smith,Corporate,Central,5,10,24591.51,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0348,David Jackson,Consumer,South,107,7,14427.87,2,1,1,21,4,Lost,#c0392b
+CUST-0349,Barbara Wilson,Home Office,Central,76,7,25254.01,3,1,2,31,6,Promising,#f39c12
+CUST-0350,Richard Anderson,Home Office,West,5,14,59023.98,5,5,5,55,15,Champions,#2ecc71
+CUST-0351,Barbara Davis,Home Office,East,83,9,42584.15,3,3,4,33,10,Promising,#f39c12
+CUST-0352,Linda Johnson,Corporate,East,288,11,49334.86,1,4,4,14,9,At Risk,#e74c3c
+CUST-0353,David Williams,Consumer,West,203,10,36891.27,1,3,3,13,7,Lost,#c0392b
+CUST-0354,Linda Wilson,Home Office,East,40,10,47849.01,4,3,4,43,11,Potential Loyalists,#3498db
+CUST-0355,Jennifer Jones,Corporate,East,26,13,63705.02,5,5,5,55,15,Champions,#2ecc71
+CUST-0356,David Anderson,Consumer,Central,8,13,43960.23,5,5,4,55,14,Champions,#2ecc71
+CUST-0357,Jennifer Johnson,Home Office,South,124,13,36330.44,2,5,3,25,10,At Risk,#e74c3c
+CUST-0358,Robert Thomas,Home Office,Central,201,11,44062.19,1,4,4,14,9,At Risk,#e74c3c
+CUST-0359,Mary Anderson,Home Office,East,47,10,45042.23,4,3,4,43,11,Potential Loyalists,#3498db
+CUST-0360,Robert Taylor,Home Office,East,221,6,19881.89,1,1,1,11,3,Lost,#c0392b
+CUST-0361,Barbara Thomas,Consumer,Central,303,12,49254.48,1,4,4,14,9,At Risk,#e74c3c
+CUST-0362,Michael Taylor,Corporate,South,119,8,38627.44,2,2,3,22,7,Lost,#c0392b
+CUST-0363,Mary Taylor,Home Office,East,123,10,37598.03,2,3,3,23,8,Need Attention,#e67e22
+CUST-0364,Jennifer Smith,Corporate,Central,99,7,38777.49,3,1,3,31,7,Promising,#f39c12
+CUST-0365,Patricia Garcia,Corporate,South,68,10,34865.97,3,3,3,33,9,Promising,#f39c12
+CUST-0366,John Williams,Consumer,East,101,14,43238.9,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0367,William Moore,Home Office,South,3,12,44735.21,5,4,4,54,13,Champions,#2ecc71
+CUST-0368,Richard Anderson,Consumer,West,128,11,37261.47,2,4,3,24,9,Need Attention,#e67e22
+CUST-0369,John Williams,Home Office,Central,31,14,47641.92,4,5,4,45,13,Loyal Customers,#27ae60
+CUST-0370,James Miller,Corporate,East,115,12,55839.26,2,4,5,24,11,Need Attention,#e67e22
+CUST-0371,Barbara Jones,Home Office,East,38,9,24093.71,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0372,William Brown,Corporate,Central,59,12,29459.32,4,4,2,44,10,Loyal Customers,#27ae60
+CUST-0373,Jennifer Taylor,Home Office,Central,93,8,21161.56,3,2,1,32,6,Promising,#f39c12
+CUST-0374,Richard Jones,Corporate,Central,12,11,19530.95,5,4,1,54,10,Champions,#2ecc71
+CUST-0375,Jessica Brown,Home Office,Central,227,7,28127.46,1,1,2,11,4,Lost,#c0392b
+CUST-0376,James Taylor,Corporate,East,9,16,57854.03,5,5,5,55,15,Champions,#2ecc71
+CUST-0377,Mary Thomas,Home Office,South,209,11,61680.47,1,4,5,14,10,At Risk,#e74c3c
+CUST-0378,Mary Moore,Consumer,West,12,14,58791.47,5,5,5,55,15,Champions,#2ecc71
+CUST-0379,William Williams,Corporate,South,55,15,54357.33,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0380,Jessica Davis,Corporate,West,7,10,42752.91,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0381,James Miller,Home Office,West,52,4,22971.8,4,1,1,41,6,Potential Loyalists,#3498db
+CUST-0382,Michael Johnson,Corporate,South,37,13,36593.26,4,5,3,45,12,Loyal Customers,#27ae60
+CUST-0383,Jennifer Johnson,Home Office,East,207,10,38250.37,1,3,3,13,7,Lost,#c0392b
+CUST-0384,John Smith,Corporate,South,8,10,46281.01,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0385,Richard Thomas,Corporate,Central,121,7,25297.8,2,1,2,21,5,Lost,#c0392b
+CUST-0386,James Johnson,Consumer,Central,16,9,41089.0,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0387,Jessica Williams,Home Office,South,172,10,16368.01,2,3,1,23,6,Need Attention,#e67e22
+CUST-0388,Richard Jones,Consumer,Central,84,10,41864.1,3,3,4,33,10,Promising,#f39c12
+CUST-0389,James Brown,Corporate,South,123,13,74260.79,2,5,5,25,12,At Risk,#e74c3c
+CUST-0390,Mary Jackson,Corporate,Central,69,12,45258.58,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0391,Barbara Brown,Home Office,West,50,11,35402.55,4,4,3,44,11,Loyal Customers,#27ae60
+CUST-0392,Michael Smith,Home Office,East,40,14,65895.72,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0393,Barbara Miller,Consumer,South,267,9,28286.16,1,3,2,13,6,Lost,#c0392b
+CUST-0394,Jennifer Johnson,Home Office,West,412,5,18864.9,1,1,1,11,3,Lost,#c0392b
+CUST-0395,Jessica Davis,Consumer,West,158,9,23576.46,2,3,2,23,7,Need Attention,#e67e22
+CUST-0396,Robert Thomas,Consumer,Central,81,8,39945.51,3,2,4,32,9,Promising,#f39c12
+CUST-0397,Jennifer Brown,Home Office,South,263,5,19822.46,1,1,1,11,3,Lost,#c0392b
+CUST-0398,Susan Moore,Corporate,West,2,10,47390.52,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0399,Jennifer Wilson,Corporate,East,34,7,22651.28,4,1,1,41,6,Potential Loyalists,#3498db
+CUST-0400,Susan Davis,Home Office,East,210,11,43282.43,1,4,4,14,9,At Risk,#e74c3c
+CUST-0401,Mary Thomas,Corporate,East,62,6,29658.73,3,1,2,31,6,Promising,#f39c12
+CUST-0402,Patricia Smith,Consumer,West,80,7,27492.29,3,1,2,31,6,Promising,#f39c12
+CUST-0403,Robert Wilson,Corporate,West,11,11,42131.91,5,4,4,54,13,Champions,#2ecc71
+CUST-0404,James Moore,Home Office,Central,249,9,53596.76,1,3,5,13,9,Lost,#c0392b
+CUST-0405,Jennifer Jackson,Consumer,East,151,5,26418.86,2,1,2,21,5,Lost,#c0392b
+CUST-0406,Mary Moore,Corporate,South,98,10,31771.42,3,3,3,33,9,Promising,#f39c12
+CUST-0407,Susan Davis,Corporate,Central,28,9,35746.65,5,3,3,53,11,Potential Loyalists,#3498db
+CUST-0408,Linda Thomas,Corporate,South,158,12,52173.37,2,4,5,24,11,Need Attention,#e67e22
+CUST-0409,Robert Moore,Consumer,South,27,9,45393.46,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0410,Michael Anderson,Consumer,Central,31,14,80874.04,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0411,Mary Johnson,Corporate,South,132,13,64144.12,2,5,5,25,12,At Risk,#e74c3c
+CUST-0412,Linda Anderson,Home Office,South,134,11,53248.98,2,4,5,24,11,Need Attention,#e67e22
+CUST-0413,Susan Davis,Corporate,Central,29,10,26029.54,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0414,Susan Jackson,Corporate,Central,93,11,40971.44,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0415,David Moore,Consumer,Central,90,15,57470.92,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0416,Jennifer Wilson,Home Office,West,112,8,24782.97,2,2,2,22,6,Lost,#c0392b
+CUST-0417,John Jackson,Home Office,East,248,8,34034.37,1,2,3,12,6,Lost,#c0392b
+CUST-0418,John Johnson,Consumer,Central,88,9,39341.51,3,3,3,33,9,Promising,#f39c12
+CUST-0419,Michael Anderson,Consumer,South,10,9,23892.21,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0420,Jennifer Garcia,Corporate,East,132,12,62805.39,2,4,5,24,11,Need Attention,#e67e22
+CUST-0421,John Wilson,Corporate,West,95,11,47278.92,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0422,David Jones,Consumer,Central,182,6,22471.97,1,1,1,11,3,Lost,#c0392b
+CUST-0423,Susan Williams,Corporate,West,7,4,17272.26,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0424,Mary Jones,Corporate,Central,56,10,34338.14,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0425,Barbara Jones,Home Office,Central,4,12,39043.27,5,4,3,54,12,Champions,#2ecc71
+CUST-0426,Mary Williams,Consumer,Central,146,10,36287.78,2,3,3,23,8,Need Attention,#e67e22
+CUST-0427,Susan Davis,Consumer,Central,297,14,33086.98,1,5,3,15,9,At Risk,#e74c3c
+CUST-0428,Susan Johnson,Home Office,South,128,12,58624.84,2,4,5,24,11,Need Attention,#e67e22
+CUST-0429,Jessica Williams,Home Office,South,282,7,15887.25,1,1,1,11,3,Lost,#c0392b
+CUST-0430,William Brown,Consumer,East,86,7,19163.18,3,1,1,31,5,Promising,#f39c12
+CUST-0431,Patricia Moore,Corporate,East,186,9,31943.59,1,3,3,13,7,Lost,#c0392b
+CUST-0432,William Anderson,Corporate,West,67,9,41192.3,3,3,4,33,10,Promising,#f39c12
+CUST-0433,John Anderson,Consumer,Central,181,10,31483.0,2,3,3,23,8,Need Attention,#e67e22
+CUST-0434,Michael Thomas,Home Office,West,47,9,44868.14,4,3,4,43,11,Potential Loyalists,#3498db
+CUST-0435,Michael Moore,Corporate,Central,51,11,42396.2,4,4,4,44,12,Loyal Customers,#27ae60
+CUST-0436,Jennifer Taylor,Consumer,West,22,16,64773.75,5,5,5,55,15,Champions,#2ecc71
+CUST-0437,David Wilson,Corporate,Central,43,9,30369.14,4,3,2,43,9,Potential Loyalists,#3498db
+CUST-0438,David Anderson,Consumer,East,26,11,49043.23,5,4,4,54,13,Champions,#2ecc71
+CUST-0439,William Jackson,Consumer,East,76,17,64632.19,3,5,5,35,13,Loyal Customers,#27ae60
+CUST-0440,John Jones,Consumer,West,99,8,19942.29,3,2,1,32,6,Promising,#f39c12
+CUST-0441,Susan Brown,Corporate,East,134,13,62839.86,2,5,5,25,12,At Risk,#e74c3c
+CUST-0442,Robert Brown,Home Office,South,283,4,12856.74,1,1,1,11,3,Lost,#c0392b
+CUST-0443,David Jones,Home Office,South,52,14,55526.61,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0444,David Williams,Home Office,West,41,9,21967.26,4,3,1,43,8,Potential Loyalists,#3498db
+CUST-0445,David Anderson,Home Office,East,14,14,32292.19,5,5,3,55,13,Champions,#2ecc71
+CUST-0446,James Jackson,Consumer,South,140,10,42932.57,2,3,4,23,9,Need Attention,#e67e22
+CUST-0447,David Moore,Home Office,West,349,8,15910.58,1,2,1,12,4,Lost,#c0392b
+CUST-0448,Richard Anderson,Corporate,South,170,10,34081.44,2,3,3,23,8,Need Attention,#e67e22
+CUST-0449,David Wilson,Corporate,West,55,8,25242.45,4,2,2,42,8,Potential Loyalists,#3498db
+CUST-0450,Patricia Moore,Home Office,South,69,8,30281.13,3,2,2,32,7,Promising,#f39c12
+CUST-0451,Linda Johnson,Home Office,Central,113,9,29276.26,2,3,2,23,7,Need Attention,#e67e22
+CUST-0452,Linda Miller,Corporate,West,236,10,45132.18,1,3,4,13,8,Lost,#c0392b
+CUST-0453,Jennifer Anderson,Consumer,Central,170,10,40869.59,2,3,4,23,9,Need Attention,#e67e22
+CUST-0454,Susan Jackson,Corporate,South,199,13,39332.73,1,5,3,15,9,At Risk,#e74c3c
+CUST-0455,Richard Garcia,Home Office,Central,92,7,28600.3,3,1,2,31,6,Promising,#f39c12
+CUST-0456,Patricia Davis,Consumer,West,63,13,50501.92,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0457,Patricia Williams,Consumer,South,105,10,41906.52,3,3,4,33,10,Promising,#f39c12
+CUST-0458,Michael Jackson,Home Office,West,62,11,43221.16,3,4,4,34,11,Loyal Customers,#27ae60
+CUST-0459,Jessica Williams,Corporate,Central,17,6,3441.28,5,1,1,51,7,Potential Loyalists,#3498db
+CUST-0460,Richard Williams,Corporate,South,76,15,43133.98,3,5,4,35,12,Loyal Customers,#27ae60
+CUST-0461,Robert Davis,Consumer,Central,222,7,16231.42,1,1,1,11,3,Lost,#c0392b
+CUST-0462,William Davis,Consumer,West,149,6,19750.37,2,1,1,21,4,Lost,#c0392b
+CUST-0463,Jennifer Smith,Consumer,East,264,6,14830.23,1,1,1,11,3,Lost,#c0392b
+CUST-0464,Barbara Jackson,Home Office,South,215,10,42526.73,1,3,4,13,8,Lost,#c0392b
+CUST-0465,William Smith,Consumer,Central,64,6,21834.63,3,1,1,31,5,Promising,#f39c12
+CUST-0466,Robert Thomas,Corporate,Central,25,14,82725.72,5,5,5,55,15,Champions,#2ecc71
+CUST-0467,James Miller,Consumer,Central,22,9,27082.09,5,3,2,53,10,Potential Loyalists,#3498db
+CUST-0468,William Jones,Consumer,East,59,10,37032.58,4,3,3,43,10,Potential Loyalists,#3498db
+CUST-0469,Linda Moore,Home Office,Central,216,8,30190.17,1,2,2,12,5,Lost,#c0392b
+CUST-0470,David Anderson,Consumer,South,105,8,30226.03,3,2,2,32,7,Promising,#f39c12
+CUST-0471,Michael Garcia,Corporate,East,40,7,22735.18,4,2,1,42,7,Potential Loyalists,#3498db
+CUST-0472,Patricia Anderson,Home Office,South,162,8,24394.53,2,2,2,22,6,Lost,#c0392b
+CUST-0473,James Smith,Consumer,Central,18,14,46394.46,5,5,4,55,14,Champions,#2ecc71
+CUST-0474,Richard Davis,Home Office,East,85,13,38823.41,3,5,3,35,11,Loyal Customers,#27ae60
+CUST-0475,Barbara Wilson,Consumer,Central,199,10,26418.42,1,3,2,13,6,Lost,#c0392b
+CUST-0476,Jennifer Williams,Corporate,South,2,10,46351.57,5,3,4,53,12,Potential Loyalists,#3498db
+CUST-0477,Jennifer Wilson,Home Office,South,23,12,38345.99,5,4,3,54,12,Champions,#2ecc71
+CUST-0478,Robert Davis,Consumer,Central,39,8,17917.03,4,2,1,42,7,Potential Loyalists,#3498db
+CUST-0479,David Johnson,Corporate,South,57,17,53899.51,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0480,Barbara Davis,Corporate,South,33,16,60363.8,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0481,Barbara Davis,Consumer,East,42,16,62884.43,4,5,5,45,14,Loyal Customers,#27ae60
+CUST-0482,Jessica Taylor,Consumer,Central,463,3,9933.75,1,1,1,11,3,Lost,#c0392b
+CUST-0483,Susan Johnson,Consumer,West,184,11,37332.45,1,4,3,14,8,At Risk,#e74c3c
+CUST-0484,Jennifer Miller,Consumer,West,188,4,10077.9,1,1,1,11,3,Lost,#c0392b
+CUST-0485,Michael Wilson,Home Office,Central,5,11,47245.52,5,4,4,54,13,Champions,#2ecc71
+CUST-0486,Susan Williams,Home Office,Central,7,12,43868.14,5,4,4,54,13,Champions,#2ecc71
+CUST-0487,Jennifer Taylor,Corporate,East,16,11,53363.15,5,4,5,54,14,Champions,#2ecc71
+CUST-0488,John Davis,Home Office,Central,53,9,21046.51,4,3,1,43,8,Potential Loyalists,#3498db
+CUST-0489,Jennifer Taylor,Home Office,South,274,5,17148.06,1,1,1,11,3,Lost,#c0392b
+CUST-0490,Linda Brown,Consumer,South,190,12,51411.2,1,4,5,14,10,At Risk,#e74c3c
+CUST-0491,Robert Brown,Corporate,South,43,10,63382.31,4,3,5,43,12,Potential Loyalists,#3498db
+CUST-0492,Susan Thomas,Corporate,South,349,6,26413.05,1,1,2,11,4,Lost,#c0392b
+CUST-0493,Jennifer Wilson,Home Office,South,10,8,27455.44,5,2,2,52,9,Potential Loyalists,#3498db
+CUST-0494,Mary Anderson,Home Office,South,86,7,15078.45,3,2,1,32,6,Promising,#f39c12
+CUST-0495,Jessica Garcia,Consumer,Central,283,7,12875.46,1,2,1,12,4,Lost,#c0392b
+CUST-0496,Robert Thomas,Consumer,South,25,13,55178.52,5,5,5,55,15,Champions,#2ecc71
+CUST-0497,David Jones,Home Office,South,56,9,42645.6,4,3,4,43,11,Potential Loyalists,#3498db
+CUST-0498,Patricia Jackson,Home Office,Central,57,13,47196.57,4,5,4,45,13,Loyal Customers,#27ae60
+CUST-0499,Susan Jones,Consumer,South,248,8,22314.9,1,2,1,12,4,Lost,#c0392b
+CUST-0500,Susan Anderson,Consumer,West,155,8,15931.93,2,2,1,22,5,Lost,#c0392b
